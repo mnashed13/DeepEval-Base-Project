@@ -9,17 +9,18 @@ This project serves as a foundation for evaluating Large Language Models (LLMs) 
 ## 🚀 Getting Started
 
 1. Clone this repository
-2. Install dependencies:
-
-```bash
-pip install deepeval
-```
-
-3. Create a virtual environment (recommended):
+2. Create a virtual environment (recommended):
 
 ```bash
 python -m venv venv
 source venv/bin/activate  # On Windows, use `venv\Scripts\activate`
+```
+
+3. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+pip install -e .
 ```
 
 4. Use VS Code's launch configurations to run tests:
